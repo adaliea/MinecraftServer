@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "dev.dacubeking.smartpickup.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ItemEntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -94,7 +94,7 @@ services:
       REMOVE_OLD_MODS_INCLUDE: "voxy-server-side-fabric*.jar"
     volumes:
       - "./data:/data"
-      # Local jars copied into /data/mods at startup (patched VSS; see mods/README.md)
+      # Local jars copied into /data/mods at startup (patched VSS and Smart Pickup; see mods/README.md)
       - "./mods:/mods:ro"
       # Server list icon (64x64 pixel-art cactus); read at startup
       - "./server-icon.png:/data/server-icon.png:ro"
