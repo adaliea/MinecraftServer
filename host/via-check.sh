@@ -27,7 +27,9 @@ found=""
 while IFS=$'\t' read -r num type date url; do
   curl -fsSL -m 120 -A "$UA" -o "$tmp/vv.jar" "$url"
   # List to a file first: grep -q exits early, and pipefail would count unzip's SIGPIPE as a miss.
-  unzip -Z1 "$tmp/vv.jar" > "$tmp/files.txt"
+  # (python3's zipfile rather than unzip, which the host doesn't have)
+  python3 -I -c 'import sys, zipfile; print("\n".join(zipfile.ZipFile(sys.argv[1]).namelist()))' \
+    "$tmp/vv.jar" > "$tmp/files.txt"
   if grep -q "/protocols/$PROTO/" "$tmp/files.txt"; then
     found="$num ($type, published $date)"
     break
