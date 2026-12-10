@@ -64,3 +64,25 @@ sudo systemctl enable --now mc-auto-update.timer
 systemctl list-timers apt-daily apt-daily-upgrade mc-auto-update
 journalctl -u mc-auto-update        # last run
 ```
+
+## via-check (email when ViaVersion supports the next client version)
+
+Every morning at 07:00 US Eastern, `via-check.sh` downloads the newest three ViaVersion
+Fabric builds from Modrinth and looks for the translation between the server's version and
+the next one (`protocols/v26_3to26_4` while the server is on 26.3 and players are moving to
+26.4). When a build has it, the script emails once through `alert.sh` and records that in
+`/var/lib/via-check/`, so it stays quiet after that. Then add ViaFabric and that ViaVersion
+build to `MODRINTH_PROJECTS` so newer clients can join.
+
+After a Minecraft update, change `FROM_VERSION` and `TO_VERSION` in `via-check.service`
+and reinstall it to watch for the next version.
+
+Install or update on the host:
+
+```
+sudo cp host/via-check.service host/via-check.timer /etc/systemd/system/
+sudo systemctl daemon-reload
+sudo systemctl enable --now via-check.timer
+sudo systemctl start via-check   # run it now
+journalctl -u via-check          # last result
+```

@@ -1,0 +1,12 @@
+[Unit]
+Description=Email once when ViaVersion can let newer clients join (see host/README.md)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+# The server's Minecraft version and the client version we're waiting on
+Environment=FROM_VERSION=26.3
+Environment=TO_VERSION=26.4
+ExecStart=/home/ubuntu/MinecraftServer/host/via-check.sh
+TimeoutStartSec=10min
