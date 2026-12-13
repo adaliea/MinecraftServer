@@ -24,12 +24,13 @@ and add `{"slug": "euphonium"}` to `mods` instead.
 ## rollbacknet-0.1.0+26.3-fabric.jar
 
 Rollback Networking, our own mod, also installed on the server (it runs on both sides).
-Installed by default with the pack.
+Installed by default with the pack. Since pack 2026-12-13.2 it includes mob interpolation
+with instant knockback and hit feedback.
 
-- Source: `~/.t3/projects/mc-rollback-networking` on adalie-linux, commit `217fddf`,
+- Source: `~/.t3/projects/mc-rollback-networking` on adalie-linux, commit `78e35fb`,
   built from `versions/26.3-fabric`. Network protocol 6; the server runs the same jar.
 - Needs Minecraft 26.3, Fabric Loader 0.20.1 or newer, Java 25 and Fabric API.
 - License: All Rights Reserved (not published elsewhere).
-- sha256: `389d73983e3366c19c777a6e694743bd9c49513fd48dd08c418b8689e984460b`
+- sha256: `c082bec04c8af00dc9ad4ad4335b4fdc55821e45ff93967f33b2b6f2cf992f91`
 
 Update the client and server jars together so their protocol versions match.
