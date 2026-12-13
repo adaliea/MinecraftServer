@@ -58,7 +58,8 @@
     {"slug": "xaeros-world-map", "optional": true}
   ],
   "local_mods": [
-    {"path": "local/euphonium-1.0.3+26.3-dacubeking.jar"}
+    {"path": "local/euphonium-1.0.3+26.3-dacubeking.jar"},
+    {"path": "local/rollbacknet-0.1.0+26.3-fabric.jar"}
   ],
   "local_resourcepacks": [
     {"path": "local/VanillaTweaks_r429177_MC26.3.x.zip"}

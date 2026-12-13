@@ -20,3 +20,16 @@ ambience, by svenhjol and Sisby folk) to Minecraft 26.3 Fabric. Upstream stopped
 
 If an official 26.3 build appears on Modrinth, delete the jar and its `local_mods` entry
 and add `{"slug": "euphonium"}` to `mods` instead.
+
+## rollbacknet-0.1.0+26.3-fabric.jar
+
+Rollback Networking, our own mod, also installed on the server (it runs on both sides).
+Installed by default with the pack.
+
+- Source: `~/.t3/projects/mc-rollback-networking` on adalie-linux, commit `217fddf`,
+  built from `versions/26.3-fabric`. Network protocol 6; the server runs the same jar.
+- Needs Minecraft 26.3, Fabric Loader 0.20.1 or newer, Java 25 and Fabric API.
+- License: All Rights Reserved (not published elsewhere).
+- sha256: `389d73983e3366c19c777a6e694743bd9c49513fd48dd08c418b8689e984460b`
+
+Update the client and server jars together so their protocol versions match.
