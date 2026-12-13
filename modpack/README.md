@@ -38,3 +38,9 @@ pick block turned off, so it does nothing until a player sets it up. The default
 `defaults/config/litematica.json` and go out through yosbr, which only writes them when the
 player has no `config/litematica.json` yet. To use it: Mod Menu, Litematica, Hotkeys, then
 bind `openGuiMainMenu` (M is taken by Xaero's world map).
+
+## GLA (macOS)
+
+GLA gives Apple Silicon Macs modern OpenGL, so Voxy and advanced Iris shader packs work
+there. It's installed for everyone because it checks the OS first: on Windows, Linux and Intel Macs it prints "gla is only supported on macos" and
+does nothing else. Pinned to 1.2.0 (`3y0lo8dU`).

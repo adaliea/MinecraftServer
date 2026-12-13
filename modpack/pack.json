@@ -55,7 +55,8 @@
     {"slug": "coolrain"},
 
     {"slug": "xaeros-minimap", "optional": true},
-    {"slug": "xaeros-world-map", "optional": true}
+    {"slug": "xaeros-world-map", "optional": true},
+    {"slug": "gla", "version": "3y0lo8dU"}
   ],
   "local_mods": [
     {"path": "local/euphonium-1.0.3+26.3-dacubeking.jar"},
