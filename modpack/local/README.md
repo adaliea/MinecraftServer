@@ -32,11 +32,14 @@ server build also fixes inventory clicks during hopper transfers and opening act
 Pack 2026-12-20.2 adds adaptive prediction during low TPS and server stalls.
 The matching server update fixes Happy Ghast steering while riding and supports
 interpolated player movement with immediate hit feedback.
+Pack 2026-12-20.3 sends hotbar changes before mining starts, reconciles
+mining progress with server updates and retries cancelled
+breaks while attack is held when paired with the updated server.
 
-- Source: `mc-rollback-networking`, commit `6f600b7`,
+- Source: `mc-rollback-networking`, commit `f9cec52`,
   built from `versions/26.3-fabric`. Network protocol 6; the server runs the same jar.
 - Needs Minecraft 26.3, Fabric Loader 0.20.1 or newer, Java 25 and Fabric API.
 - License: All Rights Reserved (not published elsewhere).
-- sha256: `960728ac38f966144c912ca4960d5be80186426810db37c1148a64aac300273e`
+- sha256: `447bd0954c0239d8f2ff7fcdb0a989c5213360f7eabed48a2eca400ebf649f71`
 
 Update the client and server jars together so their protocol versions match.
