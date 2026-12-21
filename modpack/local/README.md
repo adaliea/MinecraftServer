@@ -26,12 +26,14 @@ and add `{"slug": "euphonium"}` to `mods` instead.
 Rollback Networking, our own mod, also installed on the server (it runs on both sides).
 Installed by default with the pack. Since pack 2026-12-13.2 it includes mob interpolation
 with instant knockback and hit feedback, and since 2026-12-13.3 local mining particles
-and sounds and a fall damage preview.
+and sounds and a fall damage preview. Pack 2026-12-20 adds predicted Knockback and
+Punch, armor resistance updates and immediate firework launch sounds. The matching
+server build also fixes inventory clicks during hopper transfers and opening active crafters.
 
-- Source: `~/.t3/projects/mc-rollback-networking` on adalie-linux, commit `f0d594d`,
+- Source: `mc-rollback-networking`, commit `f6a041e`,
   built from `versions/26.3-fabric`. Network protocol 6; the server runs the same jar.
 - Needs Minecraft 26.3, Fabric Loader 0.20.1 or newer, Java 25 and Fabric API.
 - License: All Rights Reserved (not published elsewhere).
-- sha256: `ae4e7d24b1324898b145f3b8611503543fd63f803af5f98fc101ce65fc3c351f`
+- sha256: `f9eebda12b6905b74ae5b1a3a6e5dfcb10eac78077124a8a258bc2a3a62584e3`
 
 Update the client and server jars together so their protocol versions match.
