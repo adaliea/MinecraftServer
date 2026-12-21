@@ -35,11 +35,15 @@ interpolated player movement with immediate hit feedback.
 Pack 2026-12-20.3 sends hotbar changes before mining starts, reconciles
 mining progress with server updates and retries cancelled
 breaks while attack is held when paired with the updated server.
+Pack 2026-12-20.4 keeps mining progress across consecutive breaks and
+prevents axe durability updates from interrupting the next log.
+The matching server preserves mining through compatible redstone changes
+and checks whether a disappearing mob actually blocked a placement.
 
-- Source: `mc-rollback-networking`, commit `f9cec52`,
+- Source: `mc-rollback-networking`, commit `437ffad`,
   built from `versions/26.3-fabric`. Network protocol 6; the server runs the same jar.
 - Needs Minecraft 26.3, Fabric Loader 0.20.1 or newer, Java 25 and Fabric API.
 - License: All Rights Reserved (not published elsewhere).
-- sha256: `447bd0954c0239d8f2ff7fcdb0a989c5213360f7eabed48a2eca400ebf649f71`
+- sha256: `dc4289133f6ed14ae1ef64479fd78f127e9387dba37e4ce36ff36ca737072c0d`
 
 Update the client and server jars together so their protocol versions match.
