@@ -29,11 +29,14 @@ with instant knockback and hit feedback, and since 2026-12-13.3 local mining par
 and sounds and a fall damage preview. Pack 2026-12-20 adds predicted Knockback and
 Punch, armor resistance updates and immediate firework launch sounds. The matching
 server build also fixes inventory clicks during hopper transfers and opening active crafters.
+Pack 2026-12-20.2 adds adaptive prediction during low TPS and server stalls.
+The matching server update fixes Happy Ghast steering while riding and supports
+interpolated player movement with immediate hit feedback.
 
-- Source: `mc-rollback-networking`, commit `f6a041e`,
+- Source: `mc-rollback-networking`, commit `6f600b7`,
   built from `versions/26.3-fabric`. Network protocol 6; the server runs the same jar.
 - Needs Minecraft 26.3, Fabric Loader 0.20.1 or newer, Java 25 and Fabric API.
 - License: All Rights Reserved (not published elsewhere).
-- sha256: `f9eebda12b6905b74ae5b1a3a6e5dfcb10eac78077124a8a258bc2a3a62584e3`
+- sha256: `960728ac38f966144c912ca4960d5be80186426810db37c1148a64aac300273e`
 
 Update the client and server jars together so their protocol versions match.
