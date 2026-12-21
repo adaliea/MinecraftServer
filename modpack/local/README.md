@@ -39,11 +39,14 @@ Pack 2026-12-20.4 keeps mining progress across consecutive breaks and
 prevents axe durability updates from interrupting the next log.
 The matching server preserves mining through compatible redstone changes
 and checks whether a disappearing mob actually blocked a placement.
+Pack 2026-12-20.5 adjusts input pacing when latency rises. The matching
+server checks delayed block actions against both views and avoids replaying
+movement when tools refresh their attack or mining attributes.
 
-- Source: `mc-rollback-networking`, commit `437ffad`,
+- Source: `mc-rollback-networking`, commit `6ad695d`,
   built from `versions/26.3-fabric`. Network protocol 6; the server runs the same jar.
 - Needs Minecraft 26.3, Fabric Loader 0.20.1 or newer, Java 25 and Fabric API.
 - License: All Rights Reserved (not published elsewhere).
-- sha256: `dc4289133f6ed14ae1ef64479fd78f127e9387dba37e4ce36ff36ca737072c0d`
+- sha256: `60cd18f48def78f4760fc8784500907bc3d6a3001e11a62b49e4315d68f35586`
 
 Update the client and server jars together so their protocol versions match.
