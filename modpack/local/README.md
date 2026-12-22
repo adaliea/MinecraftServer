@@ -42,11 +42,13 @@ and checks whether a disappearing mob actually blocked a placement.
 Pack 2026-12-20.5 adjusts input pacing when latency rises. The matching
 server checks delayed block actions against both views and avoids replaying
 movement when tools refresh their attack or mining attributes.
+Pack 2026-12-21 smooths knockback for interpolated mobs and players as
+movement arrives. This client update works with the existing server.
 
-- Source: `mc-rollback-networking`, commit `6ad695d`,
-  built from `versions/26.3-fabric`. Network protocol 6; the server runs the same jar.
+- Source: `mc-rollback-networking`, commit `6ec6675`,
+  built from `versions/26.3-fabric`. Network protocol 6; compatible with the 2026-12-20.5 server.
 - Needs Minecraft 26.3, Fabric Loader 0.20.1 or newer, Java 25 and Fabric API.
 - License: All Rights Reserved (not published elsewhere).
-- sha256: `60cd18f48def78f4760fc8784500907bc3d6a3001e11a62b49e4315d68f35586`
+- sha256: `702869fa3b794b484da6ef8f8b93a74e23df7b59d60228881eaab793c15aa270`
 
-Update the client and server jars together so their protocol versions match.
+Keep the client and server on matching protocol versions.
