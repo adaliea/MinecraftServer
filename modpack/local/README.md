@@ -47,11 +47,14 @@ movement arrives. This client update works with the existing server.
 Pack 2026-12-26 adds immediate feedback for survival actions including
 mining, pickups, eating, shields, projectiles, and animal interactions.
 The server confirms inventory changes, damage, and movement.
+Pack 2026-12-26.2 requires protocol 7. It preserves the order of clicks
+and turns within a tick and improves recovery of delayed inputs.
+Players using RollbackNet must update before reconnecting.
 
-- Source: `mc-rollback-networking`, commit `20f854a`,
-  built from `versions/26.3-fabric`. Network protocol 6. The server runs the same jar.
+- Source: `mc-rollback-networking`, commit `3fff80a`,
+  built from `versions/26.3-fabric`. Network protocol 7. The server runs the same jar.
 - Needs Minecraft 26.3, Fabric Loader 0.20.1 or newer, Java 25 and Fabric API.
 - License: All Rights Reserved (not published elsewhere).
-- sha256: `347ce1d5b4a639e64bc2e16e92fe59e9383760f0d939e1b665b815ff06034a15`
+- sha256: `6dc9bb8910f47ae168ac4587c37d975f8387a7d1051f85fb0c624134c7a5944f`
 
 Keep the client and server on matching protocol versions.
