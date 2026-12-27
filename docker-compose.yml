@@ -58,6 +58,10 @@ services:
         luckperms:DzQPkkXY
         no-chat-reports:6g96avt2
         universal-graves:r9hY06vQ
+        # ViaFabric + ViaVersion let 26.4 and 26.4.1 clients join while the server stays on 26.3.
+        # ViaVersion is a snapshot: 5.13.2 (the newest release) stops at 26.4. Remove both after the 26.4 update.
+        viafabric:8NaOQVJH
+        viaversion:zYzKbW0Q
         # Voxy Server Side (streams Voxy LODs) is NOT listed here: ./mods holds a patched
         # 0.20.0 build with two fixes (tick crash and dimension-change lag). Re-add once upstream has both.
         simple-voice-chat:x9jLR94Q
