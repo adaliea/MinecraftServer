@@ -44,11 +44,14 @@ server checks delayed block actions against both views and avoids replaying
 movement when tools refresh their attack or mining attributes.
 Pack 2026-12-21 smooths knockback for interpolated mobs and players as
 movement arrives. This client update works with the existing server.
+Pack 2026-12-26 adds immediate feedback for survival actions including
+mining, pickups, eating, shields, projectiles, and animal interactions.
+The server confirms inventory changes, damage, and movement.
 
-- Source: `mc-rollback-networking`, commit `6ec6675`,
-  built from `versions/26.3-fabric`. Network protocol 6; compatible with the 2026-12-20.5 server.
+- Source: `mc-rollback-networking`, commit `20f854a`,
+  built from `versions/26.3-fabric`. Network protocol 6. The server runs the same jar.
 - Needs Minecraft 26.3, Fabric Loader 0.20.1 or newer, Java 25 and Fabric API.
 - License: All Rights Reserved (not published elsewhere).
-- sha256: `702869fa3b794b484da6ef8f8b93a74e23df7b59d60228881eaab793c15aa270`
+- sha256: `347ce1d5b4a639e64bc2e16e92fe59e9383760f0d939e1b665b815ff06034a15`
 
 Keep the client and server on matching protocol versions.
