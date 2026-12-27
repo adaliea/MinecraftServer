@@ -13,6 +13,8 @@ services:
       - "25565:25565"
       # Simple Voice Chat (configured to use UDP on the game port)
       - "25565:25565/udp"
+      # RollbackNet input packets (udpPort=25566)
+      - "25566:25566/udp"
     environment:
       EULA: "TRUE"
       TYPE: "FABRIC"
