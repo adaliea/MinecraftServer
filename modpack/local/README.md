@@ -49,12 +49,15 @@ mining, pickups, eating, shields, projectiles, and animal interactions.
 The server confirms inventory changes, damage, and movement.
 Pack 2026-12-26.2 requires protocol 7. It preserves the order of clicks
 and turns within a tick and improves recovery of delayed inputs.
-Players using RollbackNet must update before reconnecting.
+Players on older protocols must update before reconnecting.
+Pack 2026-12-27 stays on protocol 7. The matching server update fixes held
+mining after lowering a shield, handles late item releases and keeps movement
+buffering from extending the time allowed for block interactions.
 
-- Source: `mc-rollback-networking`, commit `3fff80a`,
+- Source: `mc-rollback-networking`, commit `3d88c41`,
   built from `versions/26.3-fabric`. Network protocol 7. The server runs the same jar.
 - Needs Minecraft 26.3, Fabric Loader 0.20.1 or newer, Java 25 and Fabric API.
 - License: All Rights Reserved (not published elsewhere).
-- sha256: `6dc9bb8910f47ae168ac4587c37d975f8387a7d1051f85fb0c624134c7a5944f`
+- sha256: `6345f2519452b910302064090473414a740c443c31b73a52f449e415ed2c06a5`
 
 Keep the client and server on matching protocol versions.
